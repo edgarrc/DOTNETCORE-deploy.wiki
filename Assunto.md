@@ -1,8 +1,12 @@
-Interface
+## **Interface**
 
 ![image](https://github.com/user-attachments/assets/5550e41e-5ce4-40da-85c8-2c5d2449678c)
 
+<br />
+
 # 📌 Histórias de Usuário - Assunto
+
+<br />
 
 ## 📝 1. Cadastrar um novo assunto
 **Como** administrador do sistema,  
@@ -17,7 +21,7 @@ Interface
 - [ ] O sistema deve permitir definir os prazos (normal, emergencial e prioritário).  
 - [ ] O botão **"Gravar"** deve salvar o assunto no banco de dados.  
 
----
+<br />
 
 ## 📝 2. Editar um assunto existente
 **Como** administrador do sistema,  
@@ -30,7 +34,7 @@ Interface
 - [ ] O sistema deve permitir a modificação de qualquer campo do assunto.  
 - [ ] Ao clicar no botão **"Gravar"**, as alterações devem ser salvas no banco de dados.  
 
----
+<br />
 
 ## 📝 3. Excluir logicamente um assunto
 **Como** administrador do sistema,  
@@ -42,7 +46,7 @@ Interface
 - [ ] Se **"Sim"** for selecionado, o assunto deve ser marcado como excluído e não deve aparecer para os usuários finais.  
 - [ ] O assunto excluído logicamente deve permanecer visível para os administradores.  
 
----
+<br />
 
 ## 📝 4. Exportar lista de assuntos
 **Como** administrador do sistema,  
@@ -54,7 +58,7 @@ Interface
 - [ ] O sistema deve gerar um arquivo (**CSV, Excel ou PDF**) com os dados listados na tabela de assuntos.  
 - [ ] O arquivo deve conter colunas como nome do assunto, resumo, status de exclusão, entre outras.  
 
----
+<br />
 
 ## 📝 5. Associar um assunto a várias estruturas organizacionais
 **Como** administrador do sistema,  
@@ -66,6 +70,4 @@ Interface
 - [ ] Deve haver uma opção para **associar automaticamente** o assunto a todas as estruturas.  
 - [ ] O sistema deve permitir a associação do assunto a diferentes subestruturas dentro de uma área de tratamento.  
 
----
-
-### 🚀 **Essas histórias definem as funcionalidades principais da tela de gestão de assuntos no sistema de ouvidoria.**
+<br />
