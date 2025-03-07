@@ -14,12 +14,12 @@
 **Para que** os usuários possam registrar reclamações, sugestões ou dúvidas relacionadas a esse tema.  
 
 ### ✅ Critérios de Aceitação
-- [ ] Deve ser possível inserir um nome para o assunto.  
-- [ ] Deve ser possível associar o assunto a uma área de tratamento.  
-- [ ] Deve ser possível adicionar um resumo descritivo do assunto.  
-- [ ] O sistema deve permitir definir se a observação será obrigatória ou não.  
-- [ ] O sistema deve permitir definir os prazos (normal, emergencial e prioritário).  
-- [ ] O botão **"Gravar"** deve salvar o assunto no banco de dados.  
+- [x] Deve ser possível inserir um nome para o assunto.  
+- [X] Deve ser possível associar o assunto a uma área de tratamento.  
+- [X] Deve ser possível adicionar um resumo descritivo do assunto.  
+- [X] O sistema deve permitir definir se a observação será obrigatória ou não.  
+- [X] O sistema deve permitir definir os prazos (normal, emergencial e prioritário).  
+- [X] O botão **"Gravar"** deve salvar o assunto no banco de dados.  
 
 <br />
 
